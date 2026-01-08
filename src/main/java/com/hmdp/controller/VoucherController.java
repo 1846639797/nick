@@ -25,7 +25,7 @@ public class VoucherController {
     /**
      * 新增秒杀券
      * @param voucher 优惠券信息，包含秒杀信息
-     * @return 优惠券id
+     * @return 优惠券i
      */
     @PostMapping("seckill")
     public Result addSeckillVoucher(@RequestBody Voucher voucher) {
